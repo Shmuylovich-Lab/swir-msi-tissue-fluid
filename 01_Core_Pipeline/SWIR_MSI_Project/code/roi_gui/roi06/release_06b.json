@@ -1,0 +1,31 @@
+{
+  "ID": "ROI06b_unencoded_stretch_v1",
+  "OriginalCodeDigests": {
+    "Roi06App": "33afdbc0a131f40cae380f9e159552ea4a5af0117e9ff5da649186fc7427d0f7",
+    "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+    "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+    "r06_store": "a58084e947941f3735a46e9ce625d462eb42fb19c9d363051276a3b9409988ea",
+    "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+    "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+  },
+  "CurrentCodeDigests": {
+    "audit_06_sources": "7de47f26b8b8acc519f4e9d8769733bfbb0ab247f35a6227dc06b2d098081bad",
+    "compare_06_readers": "0853c2b421ce7f807b9c76824376c49c9fec3ac746ebfad3082ff1a517e52d4a",
+    "compare_06_results": "890f8756bba644c0e5ad4095fdaf28484679c42eb0c0d65a4dd3b7a0f2d7ea76",
+    "Roi06App": "f92382561eeb996afd45b5068ae38ae12f59b0f5115e956b5f16be98b4cea2b2",
+    "r06_export": "0409418615685de89d70ed00f90b579629fa8254228a0e24c10c297b70a86fa6",
+    "r06_store": "53714c035e000a4bca3d011bf45b57d8f8666ec18db3a9e561011d2bd1368ce1",
+    "r06b_checkinstall": "9dd983b7eff4d88f2930b717a9d187aa369993b2668ee87adfd26bfac6728d98",
+    "r06b_compat": "c04c5d4aa9b52c10a1b5a0bb78772f3ee4a3dd0463c9da90f400642b17815346",
+    "r06b_filehash": "7236b7025fe5805b8b9135b6e0f29d66d2343afe65e5683ec744761b966d044e",
+    "r06b_inventory": "dd83cb7b8716fac5a79550bfeed94208adb4aad041aee8001fa1924ce6240837",
+    "r06b_phase": "ce4f45fa552c6905a8622aaa3590a1af39718d468ce8cad35d67861642a94ce3",
+    "r06b_record": "ab4b0442fa62691190e7411b9d7b1147e4b74ff57f16f7c98bb5ea6871ee6511",
+    "r06b_source": "54fe58149e6c15f6a88725f65fc402f2b1ff153666595ec89b83cb97e0136320",
+    "r06b_viewevent": "bb73832781ba326c90c6008b933cc9a78365b79167ed21e854fc4c3c590a0f3c",
+    "r06b_views": "a9582b87f7452c5681cf771812d355fb981090d17a5d99a836536c442dcfc980",
+    "run_06_sensitivity": "f71bfcf86e4a19bf6f8aae87ca79cbc2ac1d24b64967cb7ac0ec11e8a9665874",
+    "upgrade_06_views": "ae2518fc209a0f167c62ba69b8c949472386c9d2bf7c0241bdc024c9ffd003c8"
+  },
+  "DigestConvention": "r06_hash(fileread(mfile)): SHA256 with char size header, not plain file SHA256"
+}

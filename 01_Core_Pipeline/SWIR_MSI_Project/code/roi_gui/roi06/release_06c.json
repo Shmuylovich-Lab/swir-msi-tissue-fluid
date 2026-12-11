@@ -1,0 +1,266 @@
+{
+  "ID": "ROI06c_regions_v1",
+  "SupportedBaseCodeSets": [
+    {
+      "Name": "ROI06_original",
+      "Digests": {
+        "Roi06App": "33afdbc0a131f40cae380f9e159552ea4a5af0117e9ff5da649186fc7427d0f7",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "a58084e947941f3735a46e9ce625d462eb42fb19c9d363051276a3b9409988ea",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06b",
+      "Digests": {
+        "Roi06App": "f92382561eeb996afd45b5068ae38ae12f59b0f5115e956b5f16be98b4cea2b2",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "53714c035e000a4bca3d011bf45b57d8f8666ec18db3a9e561011d2bd1368ce1",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06c",
+      "Digests": {
+        "Roi06App": "2cfd2ee3b4de5ed03ed03a4e998beb20a99cfb17a7024a89b8531ada570186dc",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "037e776a833ac140bf9a2ba8d6ca65d7298b3a5ed80eb612a958491f3c34b745",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    }
+  ],
+  "CurrentBaseCodeDigests": {
+    "Roi06App": "2cfd2ee3b4de5ed03ed03a4e998beb20a99cfb17a7024a89b8531ada570186dc",
+    "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+    "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+    "r06_store": "037e776a833ac140bf9a2ba8d6ca65d7298b3a5ed80eb612a958491f3c34b745",
+    "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+    "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+  },
+  "Files": [
+    {
+      "Function": "audit_06_sources",
+      "Path": "audit_06_sources.m",
+      "SHA256": "8b2838552d9e65de2167801219d623a4b1dffad4950e54682e7cc8a15e818007"
+    },
+    {
+      "Function": "check_06c_install",
+      "Path": "check_06c_install.m",
+      "SHA256": "ef40950587d0c3a15cccf0fd3b2cfe5291b77bce6fc09e94a6c98c5abf44caaf"
+    },
+    {
+      "Function": "compare_06_readers",
+      "Path": "compare_06_readers.m",
+      "SHA256": "27610fcc03898363759d5fd59210e00a7617668b880e49a86ae9ccfac779053f"
+    },
+    {
+      "Function": "compare_06_results",
+      "Path": "compare_06_results.m",
+      "SHA256": "d22eaeb06c4ad13f3bf04687ea2110c88bd3b2d3c2adac97388ad42f7288f388"
+    },
+    {
+      "Function": "demo_06c_roi",
+      "Path": "demo_06c_roi.m",
+      "SHA256": "cbf5ab30068155a9d7b139f0a9f4c4e14cf7349c06d86ad5c33d073e2dc42119"
+    },
+    {
+      "Function": "export_06_roi",
+      "Path": "export_06_roi.m",
+      "SHA256": "bfec0fc9261d64f7c3db3639f47e13dc44b3aed23fcc6485e58b55e4e8221066"
+    },
+    {
+      "Function": "Roi06App",
+      "Path": "helper_functions/Roi06App.m",
+      "SHA256": "ffdf9cb914a06ad7fa63ad3f1be3af95606fd7f30278a68083c7830ddf473ef0"
+    },
+    {
+      "Function": "r06_atlas",
+      "Path": "helper_functions/r06_atlas.m",
+      "SHA256": "a2f408a3b2fc4a0224bdc0bf8148f32036b6c847ef24ae40c0f1075c033af98d"
+    },
+    {
+      "Function": "r06_atomic",
+      "Path": "helper_functions/r06_atomic.m",
+      "SHA256": "42154c5a5e5075f6e46916f0da56e005fa661351134211f068e1d60e559b3b3e"
+    },
+    {
+      "Function": "r06_event",
+      "Path": "helper_functions/r06_event.m",
+      "SHA256": "d0d9abe4e16445a39503a68a33054dff188448032f460668b62cd33b07aab1eb"
+    },
+    {
+      "Function": "r06_export",
+      "Path": "helper_functions/r06_export.m",
+      "SHA256": "665ea63d3caf979aa13bd0dca60f14601e6f3876f0dc0429caf53914189bddba"
+    },
+    {
+      "Function": "r06_geom",
+      "Path": "helper_functions/r06_geom.m",
+      "SHA256": "2fac68d57ceb01b4d00e4683a0d7839df9be34a3e5563695b5ab92494c143b09"
+    },
+    {
+      "Function": "r06_hash",
+      "Path": "helper_functions/r06_hash.m",
+      "SHA256": "cd1efd923e03d0bb30a8219cb04aa49266fc2336676b50ffb866fef21f5988fe"
+    },
+    {
+      "Function": "r06_loadcase",
+      "Path": "helper_functions/r06_loadcase.m",
+      "SHA256": "f688a8d63ef0a9a374261849bd2f8a084127f3823aa83a2d8082f571d89f6a88"
+    },
+    {
+      "Function": "r06_lock",
+      "Path": "helper_functions/r06_lock.m",
+      "SHA256": "3b7cb5a4c6d9eee58f3e84e2abd282c3c17a8999f9861da54ff13800143b1ded"
+    },
+    {
+      "Function": "r06_measure",
+      "Path": "helper_functions/r06_measure.m",
+      "SHA256": "c29c313a2b4d61e0c84d17d4d289c20cb755fd7745afc992bf1e87a3c7562858"
+    },
+    {
+      "Function": "r06_now",
+      "Path": "helper_functions/r06_now.m",
+      "SHA256": "7f85efd6a760357c3f4278a42df73917d02c8a7b6186c2aa5d87eb65c73f6da7"
+    },
+    {
+      "Function": "r06_record",
+      "Path": "helper_functions/r06_record.m",
+      "SHA256": "f190e8d7617de7b03fb44216983656809fe898044ccf022f212ce8233d8c826e"
+    },
+    {
+      "Function": "r06_render_all",
+      "Path": "helper_functions/r06_render_all.m",
+      "SHA256": "dd839d0f6d8f5b1b667e60e525ac7632267a09a216ac7ecac82e0e487e20e96f"
+    },
+    {
+      "Function": "r06_store",
+      "Path": "helper_functions/r06_store.m",
+      "SHA256": "8a1230016d85c494fcbce01a4b2b8c28a3652c3c58e3f59886a1adef169ff673"
+    },
+    {
+      "Function": "r06_summary",
+      "Path": "helper_functions/r06_summary.m",
+      "SHA256": "00338139da4429e43fd5d4f2c96cabdc9fd9eb7b030c574ccc7dea17bff95ebb"
+    },
+    {
+      "Function": "r06_uid",
+      "Path": "helper_functions/r06_uid.m",
+      "SHA256": "3a54940c52c4cce8624eca2d9b30ab566634e4759c8d098a6054b2b30bb08002"
+    },
+    {
+      "Function": "r06b_checkinstall",
+      "Path": "helper_functions/r06b_checkinstall.m",
+      "SHA256": "d8f5d17a6cfac3c09de7143ff18bfca0dfbfb814e5ebef88fe32eb8f0b7e2bd4"
+    },
+    {
+      "Function": "r06b_compat",
+      "Path": "helper_functions/r06b_compat.m",
+      "SHA256": "b7039cc173a3f625d5fe4ecca8e5be287d86a0f2a5b91354da29a3f6c7a133e5"
+    },
+    {
+      "Function": "r06b_filehash",
+      "Path": "helper_functions/r06b_filehash.m",
+      "SHA256": "5d3896ca3fe6395981e21102c903486e9535fdeb1dd7da500c82f1094c92e50c"
+    },
+    {
+      "Function": "r06b_inventory",
+      "Path": "helper_functions/r06b_inventory.m",
+      "SHA256": "9917f1ce84755453933e9208d3381fdedcc66486ec5a3b8deec2484159ae8aa6"
+    },
+    {
+      "Function": "r06b_phase",
+      "Path": "helper_functions/r06b_phase.m",
+      "SHA256": "a4b29ae4f2dfc9dccd48620e49210571b82b41d3c20b82aa794832929dd8d9cc"
+    },
+    {
+      "Function": "r06b_record",
+      "Path": "helper_functions/r06b_record.m",
+      "SHA256": "6bdfbedc1d5eb5bc671f07b4dcef9e950f37d3c028f959c33bfd5bc5b7cece01"
+    },
+    {
+      "Function": "r06b_source",
+      "Path": "helper_functions/r06b_source.m",
+      "SHA256": "7ee33f5b791be5bcef18d6f0dad135a2555a87c1ec8afe926e25276063e655cf"
+    },
+    {
+      "Function": "r06b_viewevent",
+      "Path": "helper_functions/r06b_viewevent.m",
+      "SHA256": "fd5c68bb27306641293b8cd54fcdd9342efef8172b1e3800545711adbb50a42d"
+    },
+    {
+      "Function": "r06b_views",
+      "Path": "helper_functions/r06b_views.m",
+      "SHA256": "75e67292dbb53710f7dbb736b6c418c44634a5b71a50149de38ce026d6cfac2f"
+    },
+    {
+      "Function": "r06c_checkinstall",
+      "Path": "helper_functions/r06c_checkinstall.m",
+      "SHA256": "d5b8210759a16871f782451e14bb857b0ea563f96260d35a73b32c9d059b5303"
+    },
+    {
+      "Function": "r06c_compat",
+      "Path": "helper_functions/r06c_compat.m",
+      "SHA256": "f1deb96f83533148ec5421b3cca4f018645857e18985b01b1aa36b5e4a3ead55"
+    },
+    {
+      "Function": "r06c_geom",
+      "Path": "helper_functions/r06c_geom.m",
+      "SHA256": "5b3dfc0e73bb7d45aaef5e31d34407366e4882233d9d51d35363000744839250"
+    },
+    {
+      "Function": "r06c_phase",
+      "Path": "helper_functions/r06c_phase.m",
+      "SHA256": "7277dd7a89e55054273870a0d0b61a4add0a27d579dc07a63e3fb8773fbc7c12"
+    },
+    {
+      "Function": "r06c_record",
+      "Path": "helper_functions/r06c_record.m",
+      "SHA256": "09be8dfd9c31cf60fa156ea7d43b699e9e20506dba81b138b0cc1b2facd770e0"
+    },
+    {
+      "Function": "r06c_regiontable",
+      "Path": "helper_functions/r06c_regiontable.m",
+      "SHA256": "933d8b6c7ed14a134dc3f955334ddf117f50577483734e03580e85d25a1f1409"
+    },
+    {
+      "Function": "r06c_results",
+      "Path": "helper_functions/r06c_results.m",
+      "SHA256": "bf75a17219f7017dc08ee16efd6c687866a672bee7443e2ea21fbd451a05d46f"
+    },
+    {
+      "Function": "launch_06_roi",
+      "Path": "launch_06_roi.m",
+      "SHA256": "19b4a36a1b84186ed6bdc0ffef8382812497382dcffdf17f3e9228e60039d642"
+    },
+    {
+      "Function": "prepare_06_study",
+      "Path": "prepare_06_study.m",
+      "SHA256": "e97a5ba3d2a0f832f17ce32fd1911ae6b1e998752b81305900981fb3b27318d2"
+    },
+    {
+      "Function": "run_06_sensitivity",
+      "Path": "run_06_sensitivity.m",
+      "SHA256": "b710d131023d9f267cc0b598c6e962b2f9bf135830cce45c0404d91efc258269"
+    },
+    {
+      "Function": "test_06c_update",
+      "Path": "test_06c_update.m",
+      "SHA256": "e9dc2c559d5acf0fc35fcbb4cdb6d5e5792f8b56d414975105397f1b365517e9"
+    },
+    {
+      "Function": "upgrade_06_regions",
+      "Path": "upgrade_06_regions.m",
+      "SHA256": "549e5d8e61db4c126c6a49f85c06ab5cbe3e128295966fd49a908dea91d1ceb5"
+    }
+  ],
+  "HashConvention": "Files SHA256 is exact file bytes; BaseCodeDigests use r06_hash(fileread(source)).",
+  "Compatibility": "Original r06_config, study, reader worklist, old revision files, and both original/additional display caches are not rewritten.",
+  "ReleaseFingerprint": "01735dde6cb631dd098ec0819c88564235c5295c8f7d50ccdda54b65c1c97c5b"
+}

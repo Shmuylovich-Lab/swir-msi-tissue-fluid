@@ -1,0 +1,166 @@
+{
+  "ID": "ROI06d_encoded_view_v1",
+  "ReleaseFingerprint": "5f74e26aff97b31c70be59a068b8b4de09ac5f90e5e0e68392005b3adb61069d",
+  "SupportedBaseCodeSets": [
+    {
+      "Name": "ROI06_original",
+      "Digests": {
+        "Roi06App": "33afdbc0a131f40cae380f9e159552ea4a5af0117e9ff5da649186fc7427d0f7",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "a58084e947941f3735a46e9ce625d462eb42fb19c9d363051276a3b9409988ea",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06b",
+      "Digests": {
+        "Roi06App": "f92382561eeb996afd45b5068ae38ae12f59b0f5115e956b5f16be98b4cea2b2",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "53714c035e000a4bca3d011bf45b57d8f8666ec18db3a9e561011d2bd1368ce1",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06c",
+      "Digests": {
+        "Roi06App": "2cfd2ee3b4de5ed03ed03a4e998beb20a99cfb17a7024a89b8531ada570186dc",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "037e776a833ac140bf9a2ba8d6ca65d7298b3a5ed80eb612a958491f3c34b745",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06d",
+      "Digests": {
+        "Roi06App": "6f1ee1075957abd89e7d03b88e622c0f23aa0535d2f1dd5d044b2d0f5902629c",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "9069e14b6a1397af3bb1f01917d943118cd6640de790691a27dee26533ec2db5",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06d_performance_v1",
+      "Digests": {
+        "Roi06App": "a5e418d3ba8bd42ebc444419fdad6eb9958d348c7d37a2c6dcdab84532654799",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "9069e14b6a1397af3bb1f01917d943118cd6640de790691a27dee26533ec2db5",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    },
+    {
+      "Name": "ROI06e_single_view_performance_v1",
+      "Digests": {
+        "Roi06App": "81ab015e78c55c98ad506763982e30f0ce60926120df643e2821f7731f9eee58",
+        "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+        "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+        "r06_store": "9069e14b6a1397af3bb1f01917d943118cd6640de790691a27dee26533ec2db5",
+        "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+        "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+      }
+    }
+  ],
+  "CurrentBaseCodeDigests": {
+    "Roi06App": "81ab015e78c55c98ad506763982e30f0ce60926120df643e2821f7731f9eee58",
+    "r06_geom": "d3a9ae52e49b696f521820e148146266694eecbb121994eb62a8effd8590b968",
+    "r06_loadcase": "e385fc2544b028df3489b39b97b6752a75e736dafb75b76e907928df9f7a345d",
+    "r06_store": "9069e14b6a1397af3bb1f01917d943118cd6640de790691a27dee26533ec2db5",
+    "r06_hash": "b65b716c6d2a7d97041f6b56c8d72d89e60899dace53869d387900aa52eb8408",
+    "r06_record": "00c6e18d49d5ae5bb37df0fbaefc3389818d4a4327555442befbd7bac8d83ced"
+  },
+  "Files": [
+    {
+      "Function": "check_06d_install",
+      "Path": "check_06d_install.m",
+      "SHA256": "5eded3661f5c353bc54bf240248fad73b0cf1c86b62bd9ee25d6d7078cfa0976"
+    },
+    {
+      "Function": "upgrade_06_encoded_view",
+      "Path": "upgrade_06_encoded_view.m",
+      "SHA256": "f689d5f5ef46356046ecef3c76291164ecfc9eabc90131ece14ba8bbf35b45c2"
+    },
+    {
+      "Function": "test_06d_update",
+      "Path": "test_06d_update.m",
+      "SHA256": "6b5f2fc55028cbd46a77ee84a38452cf75b78b2e9e69470fdaed03411d75733f"
+    },
+    {
+      "Function": "Roi06App",
+      "Path": "helper_functions/Roi06App.m",
+      "SHA256": "d11060e39fbe20d5045b62d0e2320595a44ca56d4f87a7b6a75a1dd5effe3106"
+    },
+    {
+      "Function": "r06_store",
+      "Path": "helper_functions/r06_store.m",
+      "SHA256": "afe12f6ec807439460edc13352c9a5ec5e0e186ed7c8474deb3104f8fcb7a717"
+    },
+    {
+      "Function": "r06b_checkinstall",
+      "Path": "helper_functions/r06b_checkinstall.m",
+      "SHA256": "9bcc83abf1fe1da94410a6a3cc1537b9fd390069f00affcb10ccca8495b9a949"
+    },
+    {
+      "Function": "r06c_checkinstall",
+      "Path": "helper_functions/r06c_checkinstall.m",
+      "SHA256": "32bf59e4637dde530625c0a9a32180be761bb3f1e73a7e2fc8fb045ce12478d8"
+    },
+    {
+      "Function": "r06d_checkinstall",
+      "Path": "helper_functions/r06d_checkinstall.m",
+      "SHA256": "cb6955b801c99654ad76ec694a18b8f8f05200b4316b2ba6d6f1f2e321b6c95e"
+    },
+    {
+      "Function": "r06d_compat",
+      "Path": "helper_functions/r06d_compat.m",
+      "SHA256": "4da7a2ba83c12c1c5a739f0923e724ccf2de433c52f93b04c8b200d1e64a0ebe"
+    },
+    {
+      "Function": "r06d_views",
+      "Path": "helper_functions/r06d_views.m",
+      "SHA256": "9d4d08c4f25c27a983df5ec9440ae1cbf88417ff39506cad0a4e4e08eb16e336"
+    },
+    {
+      "Function": "r06d_record",
+      "Path": "helper_functions/r06d_record.m",
+      "SHA256": "663b1e1f01e6693ae41189074a30cdbd7ffea134a19899c2352513126a2bfa1e"
+    },
+    {
+      "Function": "r06d_viewevent",
+      "Path": "helper_functions/r06d_viewevent.m",
+      "SHA256": "adf209fd3c3d1bf9b9d5d2caeab87d07e0e01e2ca3aeb36623bf47bb3c9c673b"
+    },
+    {
+      "Function": "r06_ui_geometry",
+      "Path": "helper_functions/r06_ui_geometry.m",
+      "SHA256": "5978718afb69dae06234f296864e9f425b5fa872eaf3e69d35f9dcf4e42f42e0"
+    },
+    {
+      "Function": "test_06d_performance",
+      "Path": "test_06d_performance.m",
+      "SHA256": "40338571846a9ac135cba52c7211251baf7e766cf7153f447bf5f1627d5298ed"
+    },
+    {
+      "Function": "r06e_view_layout",
+      "Path": "helper_functions/r06e_view_layout.m",
+      "SHA256": "578ba3c9a62c66d7e4b9baa193b7f6c446cc1ead0de3af970a49bb71197f5861"
+    },
+    {
+      "Function": "test_06e_view_layout",
+      "Path": "test_06e_view_layout.m",
+      "SHA256": "92b70203211e04d1fb5b06729229386e6eff65cd61617e02feb2e012de2bf78a"
+    }
+  ],
+  "PerformancePatchID": "ROI06d_performance_v1",
+  "PerformancePatchFingerprint": "9072206f4a7c4f28125f7249756bc67cbd1ac97052c6086551818d78dbea5766",
+  "LayoutPatchID": "ROI06e_single_view_v1",
+  "LayoutPatchFingerprint": "3cdfc778023d1d97dc120aefcd917312594ed2c1755f6c13915cfd095bcf8022"
+}

@@ -1,0 +1,13 @@
+function [times, sourceTimes, frames] = figure2_validate_frame_clock(track, clock)
+%FIGURE2_VALIDATE_FRAME_CLOCK Read exact times in numeric and CSV tables.
+times = figure2_numbers(track.elapsed_time_s);
+sourceTimes = figure2_numbers(track.source_time_s);
+frames = figure2_numbers(track.frame_0based);
+assert(all(isfinite(times) & isfinite(sourceTimes) & isfinite(frames) & ...
+    frames >= 0 & frames == fix(frames)), ...
+    'Figure2:Clock','Frame indices and timestamps must be finite, and indices must be nonnegative integers.');
+assert(all(abs(sourceTimes-times-clock.origin)<1e-6), ...
+    'Figure2:Clock','Exact frame times do not match the first-visible-frame clock.');
+assert(all(abs(sourceTimes-frames/30)<1e-6), ...
+    'Figure2:Clock','Source timestamps do not match the original 30 fps frame indices.');
+end
