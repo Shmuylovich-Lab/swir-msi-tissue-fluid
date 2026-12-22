@@ -51,3 +51,17 @@ The manuscript's Figure 5 uses **subject 09**, the saved `pre`, `one_min`, and `
 ## Data availability and rights
 
 Access to the original images, videos, cohort masks and study records is handled separately from access to this code. 
+
+## License
+
+Copyright © 2026 Washington University in St. Louis.
+
+This software is made publicly available for non-commercial
+use under the terms of the Washington University User Agreement.
+
+Commercial use or sale of this software is prohibited under
+this agreement. No rights to other intellectual property,
+including patents, are granted.
+
+Please see the [LICENSE](LICENSE.MD) file for the complete terms
+and conditions of use.
